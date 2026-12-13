@@ -1,0 +1,12 @@
+beat,variant,speaker,line,tts,visual,caption,seconds,mood,sfx
+hook,A,saas,"Bahu, mujhe bhi sona bachana hai!","बहू, मुझे भी सोना बचाना है!",saas,Saas badal gayi?!,,thinking,
+hook,B,narrator,Jo saas kal tak gussa thi… aaj khud sona bachayegi?,जो सास कल तक गुस्सा थी… आज खुद सोना बचाएगी?,saas,Twist!,,,
+hook,C,bahu,Maa ji… aap?! Sona bachaogi?,माँ जी… आप?! सोना बचाओगी?,bahu,Kya?!,,shocked,
+scene,,saas,Par mere paas toh roz bas das-bees rupaye bachte hain.,पर मेरे पास तो रोज़ बस दस-बीस रुपये बचते हैं।,saas,,,thinking,
+scene,,bahu,"Maa ji, das rupaye se bhi shuru hota hai.","माँ जी, दस रुपये से भी शुरू होता है।",both,,,happy,
+scene,,saas,Sirf das rupaye?!,सिर्फ़ दस रुपये?!,both,Sirf ₹10?!,,shocked,
+scene,,bahu,"Haan! Roz ₹10, apne aap. Ek mahine mein ₹300 jama.","हाँ! रोज़ दस रुपये, अपने आप। एक महीने में तीन सौ रुपये जमा।",phone,₹10 roz,,happy,
+scene,,saas,"Toh Guddu ke birthday tak, uske liye thoda sona!","तो गुड्डू के बर्थडे तक, उसके लिए थोड़ा सोना!",saas,Guddu ka gift,,thinking,
+scene,,bahu,"Bilkul. Aur zaroorat pade toh becho, paise seedha bank mein.","बिल्कुल। और ज़रूरत पड़े तो बेचो, पैसे सीधे बैंक में।",bahu,,,happy,
+scene,,saas,Par Rajesh ko mat batana!,पर राजेश को मत बताना!,both,Raaz!,,angry,
+end,,narrator,Episode 3: Rajesh ko pata chal gaya! Comment karo SONA.,एपिसोड तीन: राजेश को पता चल गया! कमेंट करो सोना।,endcard,Episode 3: Rajesh ko pata chala! | Comment SONA | Kahani kaalpanik hai. Sone ka bhaav badalta rehta hai. HabitGold par ₹10 se shuru.,3.5,,

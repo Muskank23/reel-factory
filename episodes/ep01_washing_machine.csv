@@ -1,0 +1,11 @@
+beat,variant,speaker,line,tts,visual,caption,seconds,mood,sfx
+hook,A,saas,Ye machine kisne dilaayi?!,ये मशीन किसने दिलाई?!,machine,Saas ne pakda!,,shocked,
+hook,B,narrator,Bahu ne bina maange washing machine le li… kaise?,बहू ने बिना माँगे वॉशिंग मशीन ले ली… कैसे?,machine,Bina maange?!,,,
+hook,C,bahu,"Maa ji, aaj ek raaz bataoon?","माँ जी, आज एक राज़ बताऊँ?",bahu,Bahu ka raaz,,happy,
+scene,,saas,Itni mehngi machine?! Rajesh ne paise diye?,इतनी महँगी मशीन?! राजेश ने पैसे दिए?,both,,,shocked,
+scene,,bahu,"Nahi, Maa ji.","नहीं, माँ जी।",both,,,happy,
+scene,,saas,Toh paise aaye kahan se?!,तो पैसे आए कहाँ से?!,saas,,,angry,
+scene,,bahu,Roz ₹100 ka sona bachaya. Aath mahine mein ₹24000 jama kiye.,रोज़ सौ रुपये का सोना बचाया। आठ महीने में चौबीस हज़ार जमा किए।,phone,₹100 roz × 8 mahine,,,
+scene,,bahu,"Sona becha, paise seedha bank mein. Aur machine aa gayi!","सोना बेचा, पैसे सीधे बैंक में। और मशीन आ गई!",bahu,Machine aa gayi!,,happy,
+scene,,saas,Hmm… mujhe bhi sikhaogi?,हम्म… मुझे भी सिखाओगी?,saas,Saas maan gayi?,,thinking,
+end,,narrator,"Episode 2, Ravivaar ko. Comment karo SONA.","एपिसोड दो, रविवार को। कमेंट करो सोना।",endcard,Episode 2: Saas ka pehla ₹10 | Comment SONA | Kahani kaalpanik hai. Sone ka bhaav badalta rehta hai. HabitGold par ₹10 se shuru.,3.5,,
