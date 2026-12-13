@@ -1,0 +1,104 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "pad_seconds": 0.25,
+    "silent_beat_seconds": 2.2,
+    "music_volume": 0.12
+  },
+  "brand": {
+    "series_title": "Saas-Bahu aur Sona",
+    "ground": "#F8F5FF",
+    "violet": "#5B21B6",
+    "ink": "#1F1235",
+    "gold": "#F2C14E",
+    "dark": "#2E1065"
+  },
+  "characters": {
+    "saas": {
+      "name": "Saas",
+      "image": "assets/characters/saas.png",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "-6Hz",
+      "rate": "-4%",
+      "color": "#8E1B3A",
+      "sarvam_speaker": "roopa",
+      "sarvam_pace": 0.95,
+      "gemini_voice": "Gacrux",
+      "gemini_style": "a strict but loving 60-year-old mother-in-law from a small town in North India, speaking natural everyday Hindi with an Indian accent, expressive like a family TV serial"
+    },
+    "bahu": {
+      "name": "Bahu",
+      "image": "assets/characters/bahu.png",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+0Hz",
+      "rate": "+6%",
+      "color": "#1F7A4D",
+      "sarvam_speaker": "priya",
+      "sarvam_pace": 1.05,
+      "gemini_voice": "Sulafat",
+      "gemini_style": "a calm, smart 28-year-old daughter-in-law from a small town in North India, speaking natural everyday Hindi with an Indian accent, gentle and confident"
+    },
+    "narrator": {
+      "name": "",
+      "image": "",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+0Hz",
+      "rate": "+0%",
+      "color": "#5B21B6",
+      "sarvam_speaker": "aditya",
+      "sarvam_pace": 1.0,
+      "gemini_voice": "Charon",
+      "gemini_style": "an Indian male storyteller, dramatic Hindi TV-serial narration with an Indian accent"
+    }
+  },
+  "compliance": {
+    "blocked_words": [
+      "return",
+      "returns",
+      "profit",
+      "guaranteed",
+      "guarantee",
+      "double",
+      "munafa",
+      "pakka faayda",
+      "fixed income",
+      "risk-free",
+      "risk free"
+    ],
+    "required_disclaimer": "Sone ka bhaav badalta rehta hai"
+  },
+  "writer": {
+    "gemini_model": "gemini-flash-latest",
+    "anthropic_model": "claude-haiku-5-5"
+  },
+  "voice": {
+    "engine": "auto",
+    "language": "hi-IN",
+    "sarvam_model": "bulbul:v3",
+    "gemini_tts_model": "gemini-3.8-flash-tts",
+    "moods": {
+      "shocked": "shocked and dramatic, voice rising, like a Hindi TV serial",
+      "angry": "suspicious and sharp, scolding tone",
+      "happy": "warm, proud and confident, smiling while speaking",
+      "thinking": "slower and softer, thinking it over, a little impressed"
+    },
+    "gemini_min_gap_seconds": 21,
+    "gemini_call_timeout_seconds": 45,
+    "gemini_fallback_models": [
+      "gemini-3.8-flash-lite-tts",
+      "gemini-2.5-flash-preview-tts",
+      "gemini-2.5-pro-preview-tts",
+      "gemini-3.1-flash-tts-preview"
+    ]
+  },
+  "phone": {
+    "title": "Mera Sona",
+    "label": "Jama",
+    "amount": "24000",
+    "daily": "₹100 roz · auto-save",
+    "progress": "8 mahine pure",
+    "note": "Bhaav badalta rehta hai"
+  }
+}
